@@ -15,13 +15,10 @@ const LoginPage = () => {
         navigate("/");
     }
 
-
-
-
     return (
         <div className="bg-[#212529] w-full min-h-screen">
             <div className="w-full h-screen flex items-center justify-center tracking-wider">
-                <div className = "w-11/12 sm:w-5/12 md:w-3/12 text-sm glass">
+                <div className = "w-11/12 sm:w-5/12 md:w-3/12 text-sm bg-white rounded-4xl">
                     <div className="w-full text-center my-3">
                         <h2 className="text-2xl text-[#F8F9FA] font-medium">Login</h2>
                     </div>
